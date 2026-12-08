@@ -2,7 +2,7 @@
 title: "CV"
 ---
 
-<!-- 生成物。直すときは data/*.yaml を直して hp/gen_pages.py を実行する -->
+<!-- 生成物。直すときは cvdata/*.yaml を直して hp/gen_pages.py を実行する -->
 
 [CV (PDF)](/files/hi-cv-en.pdf)
 
